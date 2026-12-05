@@ -70,6 +70,8 @@ Academic Service
 
 ### Refereeing
 
+<div class="hon-item"><div class="hon-row"><a class="hon-title" href="https://www.sciencedirect.com/journal/journal-of-international-financial-markets-institutions-and-money">Journal of International Financial Markets, Institutions &amp; Money</a><span class="hon-year">2026</span></div></div>
+
 <div class="hon-item"><div class="hon-row"><a class="hon-title" href="https://fmpm.ch/sgf-conference">Swiss Society for Financial Market Research (SGF) Conference</a><span class="hon-year">2026</span></div></div>
 
 <div class="hon-item"><div class="hon-row"><a class="hon-title" href="https://manoa.hawaii.edu/harc/">Hawaii Accounting Research Conference</a><span class="hon-year">2025, 2026</span></div></div>
